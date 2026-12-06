@@ -36,8 +36,8 @@ Dernière mise à jour : 2026-10-31 — **v3** (ordre de Matt, 03:17 EDT : « co
 | Heures — autres marques situées à NDG | **11:00 – 23:00** — BMBD (Crémière Bin Molle Bin Dure), Café Bolon, Gâteaux Montréal, Nutrition Shake et O'oeuf à NDG suivent l'horaire général ; l'exception 16:00–3:00 vaut pour **PPP NDG seulement** |
 | Année d'établissement — règle générale | **2019** pour toutes les entreprises et tous les emplacements (2019 = le premier restaurant de Matt) — à utiliser partout où un champ « année d'établissement / fondé en / History » existe |
 | **EXCEPTION — année d'établissement PPP NDG (6280 av. Somerled)** | **2025** |
-| Emplacements des restaurants | NDG : 6280 av. Somerled, Montréal QC H3X 2B6 (O'Crêpe : 6284) · Saint-Léonard : 5839 rue Jean-Talon E, Montréal
-| Adresse fermée — ne plus jamais utiliser | 3583, rue Sainte-Catherine E (ancien Hochelaga) | |
+| Emplacements des restaurants | NDG : 6280 av. Somerled, Montréal QC H3X 2B6 (O'Crêpe : 6284) · Saint-Léonard : 5839 rue Jean-Talon E, Montréal |
+| Adresse fermée — ne plus jamais utiliser | 3583, rue Sainte-Catherine E (ancien Hochelaga) |
 
 Aucun mot de passe, aucun code, aucun numéro de compte dans ce fichier — les secrets vivent au coffre sécurisé, jamais dans GitHub ni Drive en clair.
 

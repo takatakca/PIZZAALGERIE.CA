@@ -29,14 +29,15 @@ Dernière mise à jour : 2026-10-31 — **v3** (ordre de Matt, 03:17 EDT : « co
 | Décideur (opérations, comptes plateformes) | Matthew Wallace Barnard |
 | Activités | Restaurants (CAE 9212, 9213) |
 | Courriel maître du groupe | takatak.ca@gmail.com |
-| Téléphone — Groupe TAKATAK (agence) | +1 514-825-2825 |
+| Téléphone — Groupe TAKATAK (agence) | **(833) 825-2825** (833-TAKATAK) — reste sur Phone2, ne pas le porter |
 | Téléphone — TOUS les restaurants | **+1 450-999-4999** |
 | Heures — restaurants | **11:00 – 23:00**, tous les jours |
 | **EXCEPTION — PPP NDG (6280 av. Somerled)** | **16:00 – 3:00, tous les jours** — ne JAMAIS appliquer le 11:00–23:00 à cet emplacement |
 | Heures — autres marques situées à NDG | **11:00 – 23:00** — BMBD (Crémière Bin Molle Bin Dure), Café Bolon, Gâteaux Montréal, Nutrition Shake et O'oeuf à NDG suivent l'horaire général ; l'exception 16:00–3:00 vaut pour **PPP NDG seulement** |
 | Année d'établissement — règle générale | **2019** pour toutes les entreprises et tous les emplacements (2019 = le premier restaurant de Matt) — à utiliser partout où un champ « année d'établissement / fondé en / History » existe |
 | **EXCEPTION — année d'établissement PPP NDG (6280 av. Somerled)** | **2025** |
-| Emplacements des restaurants | NDG : 6280 av. Somerled, Montréal QC H3X 2B6 (O'Crêpe : 6284) · Saint-Léonard : 5839 rue Jean-Talon E, Montréal · Hochelaga : 3583 rue Sainte-Catherine E, Montréal QC H1W 2E6 |
+| Emplacements des restaurants | NDG : 6280 av. Somerled, Montréal QC H3X 2B6 (O'Crêpe : 6284) · Saint-Léonard : 5839 rue Jean-Talon E, Montréal
+| Adresse fermée — ne plus jamais utiliser | 3583, rue Sainte-Catherine E (ancien Hochelaga) | |
 
 Aucun mot de passe, aucun code, aucun numéro de compte dans ce fichier — les secrets vivent au coffre sécurisé, jamais dans GitHub ni Drive en clair.
 

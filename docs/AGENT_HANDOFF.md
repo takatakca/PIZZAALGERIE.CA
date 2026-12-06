@@ -1,0 +1,35 @@
+# Reprise — Pizza Algérie (signé Taktak, 2026-12-06)
+
+## Où on en est
+
+Le site est une **copie conforme du code de pppmtl.com** (TanStack Start, React 19, Tailwind 4, PostgreSQL, Clover Hosted Checkout), rebrandée Pizza Algérie : même structure, mêmes pages (accueil, `/menu`, `/offers`, `/rewards`, `/order`, `/checkout`, `/track`, `/gift-cards`, `/contact`, `/about`, `/locations`, `/faq`, `/support`, compte), mêmes fonctions.
+
+Ce qui a été adapté (et uniquement cela) :
+
+- Nom « Pizza Algérie » partout où PPP apparaissait ; domaine `pizzaalgerie.ca` (par défaut ; `PUBLIC_SITE_URL` peut le remplacer).
+- Marque unique (`src/config/brands.ts`) : plus aucune autre franchise, plus de pages franchise/carrières/around-the-web/connect/marques.
+- Téléphone 450-999-4999 partout ; adresses 6280 av. Somerled (NDG) et 5839 rue Jean-Talon E (Saint-Léonard) ; heures 11 h–23 h tous les jours (pas l'exception PPP NDG 16 h–3 h).
+- Menu : les **10 plats** Pizza Algérie (ids Clover dans `brands.ts`), avec leurs vraies photos Clover ; photos PPP retirées (`src/assets` supprimé, `public/menu/clover` réduit à ces 10 plats).
+- `/offers` : « 0 article » (état vide honnête, comme PPP) ; `/rewards` : « Les récompenses s'en viennent » (aucun point, aucune inscription).
+- « breuvage » jamais « boisson » dans les libellés affichés (les identifiants/URL gardent l'ancien mot, volontairement).
+- Numéro de commande `PA-XXXXX` (préfixe ASCII). Locataire PostgreSQL par défaut `pizzaalgerie`.
+- Les identifiants internes du code gardent leur nom d'origine (`usePPP`, `PPPHeader`, `PPP_ADMIN_*`, schéma SQL `ppp`) : renommer est risqué et sans effet visible.
+
+## Blocages / décisions pour Matt (rien n'a été deviné)
+
+1. **Menu maître v3 introuvable** (ni dans le dépôt ni dans Drive) : les prix affichés sont ceux de Clover (instantané `src/data/clover/inventory.snapshot.json`), **non vérifiés** contre les règles v3 (livraison ×1,20, ramassage ×1,15, DUO +2,50 $ breuvage seulement, TRIO +5 $, COMBO +7 $ plats principaux seulement). À fournir ou à valider.
+2. **Logo officiel absent** : logo-texte provisoire (`src/components/brand/brand-mark.ts`, `public/icons/pizza-algerie-mark.svg`). Fournir le fichier pour le remplacer à un seul endroit (`ppp-logo.tsx`).
+3. **Profils Google / Facebook / Instagram / TikTok de Pizza Algérie non confirmés** : liens à `null`, aucune note Google affichée.
+4. **Domaine pizzaalgerie.ca non acheté** (aucun achat permis) ; la page Clover de commande en ligne (`CLOVER_ONLINE_ORDERING_URL`) pointe par défaut sur `https://www.clover.com/online-ordering/6280`, à confirmer.
+5. **Identifiants LIVE à poser dans Coolify** (jamais dans le dépôt) : `DATABASE_URL` (PostgreSQL Coolify), `CLOVER_*`, secrets admin ; voir `.env.example`. Aucun mode test n'a été activé.
+6. **Saint-Léonard** : affiché (adresse, heures, téléphone) mais pas encore commandable en ligne (cuisine/Clover non confirmés) ; la commande en ligne passe par NDG.
+7. **Pages légales** (`public/privacy.html`, `public/data-deletion.html`) rebrandées mais à faire relire (entité : Quadro Holdings Ltée ; numéros TPS/TVQ volontairement absents).
+8. Uber Eats est le seul canal de livraison tiers renseigné ; DoorDash/Skip retirés tant qu'aucune fiche n'est confirmée.
+
+## Vérifié
+
+`bun run typecheck` ✔ · `bun run lint` ✔ (0 erreur, 20 avertissements hérités) · `bun run test` ✔ (262 tests ; fixtures déplacées sur le Combo #1) · `NITRO_PRESET=node-server bun run build` ✔ · serveur démarré : `/`, `/menu`, `/offers`, `/rewards`, `/order`, `/contact`, `/about`, `/locations`, `/sitemap.xml`, `/llms.txt`, `/healthz` → 200, sans « PPP », « pppmtl », « boisson » ni autre franchise dans le texte rendu.
+
+## Prochaine action exacte
+
+Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher le domaine, exécuter les migrations `db/migrations` sur le PostgreSQL de Coolify, puis tester une commande LIVE réelle (paiement Clover) avant d'annoncer le site.

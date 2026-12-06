@@ -33,3 +33,10 @@ Ce qui a été adapté (et uniquement cela) :
 ## Prochaine action exacte
 
 Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher le domaine, exécuter les migrations `db/migrations` sur le PostgreSQL de Coolify, puis tester une commande LIVE réelle (paiement Clover) avant d'annoncer le site.
+
+## Mise à jour 2026-12-06 (après l'ordre « finalisation 100 % »)
+
+- **Menu maître v3** : recherche Drive refaite (titres et texte « 1,20 / DUO / TRIO ») — toujours **aucun document v3 de Pizza Algérie**. Les prix restent ceux de Clover (non vérifiés v3). Décision/fichier requis de Matt ; rien n'a été saisi par déduction.
+- **Logo, profils Google/réseaux, domaine** : inchangés — ce sont des décisions ou des achats de Matt (aucun achat permis).
+- **Analyse concurrentielle** : NON faite à un niveau « vérifié en direct ». Les recherches web n'ont renvoyé que des fiches d'annuaire (restomontreal.ca : Pizza Madona, Pizza Jumbo, Chaumont, Pizza Hut Saint-Léonard) ; le site officiel d'un concurrent direct n'a pas pu être ouvert. Aucun constat n'est donc consigné. À refaire avec un concurrent choisi par Matt (URL), puis comparer commande en ligne, suivi, offres, cartes-cadeaux, avis.
+- **LIVE** : requiert Coolify (DATABASE_URL PostgreSQL, CLOVER_*), migrations `db/migrations`, domaine et un test de commande réel. Aucun de ces accès n'est disponible dans cette session ; rien n'est déployé et le site n'est pas LIVE.

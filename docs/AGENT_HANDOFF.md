@@ -59,3 +59,10 @@ Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher
 - **État LIVE vérifié** : `pizzaalgerie.ca` ne résout pas (aucun DNS) → site non déployé. Aucun accès Coolify ni secret dans cette session ; rien n'a été inventé.
 - **PR #2** : ouvert, brouillon, 0 commentaire, CI verte.
 - Blocages inchangés : menu v3, logo, profils Google/réseaux, domaine, variables Coolify/Clover, Saint-Léonard commandable, relecture légale.
+
+## Mise à jour 2026-12-10 (audit du site construit)
+- **Audit** (build node-server, 23 routes → toutes 200, liens internes tous 200, aucun « PPP/pppmtl/boisson/Hochelaga/lorem/undefined »).
+- **Défauts corrigés** : (1) DoorDash et Skip étaient encore cités dans les textes visibles (aide, FAQ, suivi, checkout, compte, contact, support, sélecteurs de canal) alors qu'aucune fiche n'est confirmée → texte limité à Uber Eats. (2) Code postal **H1S 1M4** de Saint-Léonard retiré : c'est celui du siège REQ (5837), pas confirmé pour 5839 (règle : ne jamais deviner) ; Saint-Léonard s'affiche sans code postal tant que Matt ne le fournit pas.
+- **Constat non corrigé (hérité de PPP, copie conforme)** : titres/meta SEO en anglais sur un site fr-CA ; prix affichés « $11.99 » (format anglais) ; la catégorie Clover « Promo Pizza » ; section « Plus commandés » vide (0 produit). À décider par Matt si on les francise.
+- Drive : aucun menu v3 (recherche refaite). CI vérifiée verte sur le commit précédent ; voir le PR pour le nouveau commit.
+- Blocages inchangés : menu v3, logo, profils, domaine, Coolify/Clover, Saint-Léonard commandable, promotions, relecture légale, **code postal 5839 Jean-Talon E**.

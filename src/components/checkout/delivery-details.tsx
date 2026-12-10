@@ -326,7 +326,7 @@ export function DeliveryDetails({
                     </a>
                   </span>
                 ))
-              : "Uber Eats · DoorDash · SkipTheDishes"}
+              : "Uber Eats"}
           </p>
         </div>
       )}

@@ -97,7 +97,7 @@ export const fr: DeepPartial<Dictionary> = {
     deliveryProblemBody: "La livraison est gérée par l'application utilisée.",
     whereOrdered: "Où avez-vous commandé?",
     thirdPartyNote:
-      "Les commandes passées sur Uber Eats, DoorDash ou Skip sont gérées par ces applications. Elles détiennent le paiement et le livreur : leur service peut régler la situation plus vite.",
+      "Les commandes passées sur Uber Eats sont gérées par ces applications. Elles détiennent le paiement et le livreur : leur service peut régler la situation plus vite.",
     callRestaurant: "Appeler le restaurant",
     startOver: "Recommencer",
     stillStuck: "Toujours bloqué? Appelez Pizza Algérie et une personne vous aidera.",
@@ -143,7 +143,7 @@ export const fr: DeepPartial<Dictionary> = {
     notes: "Notes",
     noOrders: "Aucune commande",
     noOrdersBody:
-      "Vos commandes Pizza Algérie apparaîtront ici dès l'ouverture de la commande en ligne. D'ici là, commandez par téléphone ou via Uber Eats, DoorDash et Skip.",
+      "Vos commandes Pizza Algérie apparaîtront ici dès l'ouverture de la commande en ligne. D'ici là, commandez par téléphone ou via Uber Eats.",
     startOrder: "Commencer une commande",
     notFound: "Nous n'avons pas trouvé cette commande.",
     lookupHint:

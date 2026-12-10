@@ -92,7 +92,7 @@ export const en = {
     deliveryProblemBody: "Delivery is handled by the app you ordered on.",
     whereOrdered: "Where did you order?",
     thirdPartyNote:
-      "Orders placed on Uber Eats, DoorDash or Skip are handled by that app. They hold the payment and the driver, so their support can fix it fastest.",
+      "Orders placed on Uber Eats are handled by that app. They hold the payment and the driver, so their support can fix it fastest.",
     callRestaurant: "Call the restaurant",
     startOver: "Start over",
     stillStuck: "Still stuck? Call Pizza Algérie and a person will help.",
@@ -140,7 +140,7 @@ export const en = {
     notes: "Notes",
     noOrders: "No orders yet",
     noOrdersBody:
-      "Your Pizza Algérie orders will appear here as soon as online ordering opens. Until then, you can still order by phone or through Uber Eats, DoorDash and Skip.",
+      "Your Pizza Algérie orders will appear here as soon as online ordering opens. Until then, you can still order by phone or through Uber Eats.",
     startOrder: "Start an order",
     notFound: "We could not find that order.",
     lookupHint: "Enter the phone number used for the order and your order number.",

@@ -30,7 +30,7 @@ export const Route = createFileRoute("/help")({
       {
         name: "description",
         content:
-          "Get help with a Pizza Algérie order, delivery on Uber Eats, DoorDash or Skip, your Pizza Algérie account, and questions about the menu, hours and locations.",
+          "Get help with a Pizza Algérie order, delivery on Uber Eats, your Pizza Algérie account, and questions about the menu, hours and locations.",
       },
       { property: "og:title", content: "Pizza Algérie Help Centre" },
       {

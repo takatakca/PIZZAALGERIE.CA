@@ -168,7 +168,7 @@ export const restaurantLocations: RestaurantLocation[] = [
     address: "5839 Rue Jean-Talon E",
     city: "Montréal",
     province: "QC",
-    postalCode: "H1S 1M4",
+    postalCode: null,
     phone: { display: pppBusiness.phone.display, e164: pppBusiness.phone.e164 },
     lifecycleStatus: "open",
     statusNote: null,
@@ -177,7 +177,7 @@ export const restaurantLocations: RestaurantLocation[] = [
     google: {
       listingUrl: null,
       reviewsUrl: null,
-      ...mapsFor("Pizza Algérie, 5839 Rue Jean-Talon E, Montréal, QC H1S 1M4"),
+      ...mapsFor("Pizza Algérie, 5839 Rue Jean-Talon E, Montréal, QC"),
       rating: null,
       reviewCount: null,
       lastSyncedAt: null,

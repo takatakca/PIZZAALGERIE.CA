@@ -158,7 +158,7 @@ export const KITCHENS: Record<KitchenId, Kitchen> = {
     street: "5839 Rue Jean-Talon E",
     city: "Montréal",
     region: "QC",
-    postalCode: "H1S 1M4",
+    postalCode: "",
     hours: { opens: "11:00", closes: "23:00" },
   },
 };

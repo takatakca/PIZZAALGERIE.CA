@@ -66,9 +66,9 @@ function AccountPage() {
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
               {t(
-                "Orders placed through Uber Eats, DoorDash or Skip are handled by that platform, so they can't appear here — reorder them in the same app you used.",
-                "Les commandes passées sur Uber Eats, DoorDash ou Skip sont gérées par ces plateformes et ne peuvent pas apparaître ici — recommandez-les dans la même application.",
-                "Los pedidos hechos en Uber Eats, DoorDash o Skip los gestiona esa plataforma, así que no pueden aparecer aquí — vuelve a pedirlos en la misma aplicación.",
+                "Orders placed through Uber Eats are handled by that platform, so they can't appear here — reorder them in the same app you used.",
+                "Les commandes passées sur Uber Eats sont gérées par ces plateformes et ne peuvent pas apparaître ici — recommandez-les dans la même application.",
+                "Los pedidos hechos en Uber Eats los gestiona esa plataforma, así que no pueden aparecer aquí — vuelve a pedirlos en la misma aplicación.",
               )}
             </p>
           </section>

@@ -15,7 +15,7 @@ export const Route = createFileRoute("/support/")({
       {
         name: "description",
         content:
-          "Get help with a Pizza Algérie order — routed to the right place whether you ordered directly, by phone, or through Uber Eats, DoorDash or SkipTheDishes.",
+          "Get help with a Pizza Algérie order — routed to the right place whether you ordered directly, by phone, or through Uber Eats.",
       },
       { property: "og:title", content: "Pizza Algérie Support" },
       {
@@ -119,8 +119,8 @@ function SupportIndexPage() {
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 {t(
-                  "Order tracking, courier issues, cancellations and refunds for anything ordered on Uber Eats, DoorDash or SkipTheDishes.",
-                  "Le suivi de commande, les problèmes de livreur, les annulations et les remboursements pour tout ce qui est commandé sur Uber Eats, DoorDash ou SkipTheDishes.",
+                  "Order tracking, courier issues, cancellations and refunds for anything ordered on Uber Eats.",
+                  "Le suivi de commande, les problèmes de livreur, les annulations et les remboursements pour tout ce qui est commandé sur Uber Eats.",
                 )}
               </p>
             </div>

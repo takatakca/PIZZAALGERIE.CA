@@ -30,7 +30,7 @@ export const Route = createFileRoute("/track")({
       {
         name: "description",
         content:
-          "Find out where to track a Pizza Algérie order — Pizza Algérie, phone orders, Uber Eats, DoorDash or Skip the Dishes.",
+          "Find out where to track a Pizza Algérie order — Pizza Algérie, phone orders, Uber Eats.",
       },
       { property: "og:title", content: "Track your Pizza Algérie order" },
       {
@@ -150,14 +150,12 @@ function TrackPage() {
           <p className="mb-3 text-[0.65rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
             {t("How did you order?", "Comment avez-vous commandé?")}
           </p>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
             {(
               [
                 { key: "ppp_direct", en: "Pizza Algérie", fr: "Pizza Algérie" },
                 { key: "phone", en: "Phone", fr: "Téléphone" },
                 { key: "uber_eats", en: "Uber Eats", fr: "Uber Eats" },
-                { key: "doordash", en: "DoorDash", fr: "DoorDash" },
-                { key: "skip", en: "Skip", fr: "Skip" },
               ] as const
             ).map((p) => (
               <button

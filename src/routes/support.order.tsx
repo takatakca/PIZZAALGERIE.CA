@@ -162,9 +162,9 @@ function OrderSupportPage() {
           )}
           <p className="mt-3 text-xs text-muted-foreground">
             {t(
-              "Ordered on Uber Eats, DoorDash or SkipTheDishes? Those orders are tracked in that app.",
-              "Commandé sur Uber Eats, DoorDash ou SkipTheDishes? Ces commandes se suivent dans l'application utilisée.",
-              "¿Pidió por Uber Eats, DoorDash o SkipTheDishes? Esos pedidos se siguen en esa aplicación.",
+              "Ordered on Uber Eats? Those orders are tracked in that app.",
+              "Commandé sur Uber Eats? Ces commandes se suivent dans l'application utilisée.",
+              "¿Pidió por Uber EatsTheDishes? Esos pedidos se siguen en esa aplicación.",
             )}
           </p>
           <Link to="/support" className="mt-3 inline-block text-sm underline">

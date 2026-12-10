@@ -40,3 +40,16 @@ Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher
 - **Logo, profils Google/réseaux, domaine** : inchangés — ce sont des décisions ou des achats de Matt (aucun achat permis).
 - **Analyse concurrentielle** : NON faite à un niveau « vérifié en direct ». Les recherches web n'ont renvoyé que des fiches d'annuaire (restomontreal.ca : Pizza Madona, Pizza Jumbo, Chaumont, Pizza Hut Saint-Léonard) ; le site officiel d'un concurrent direct n'a pas pu être ouvert. Aucun constat n'est donc consigné. À refaire avec un concurrent choisi par Matt (URL), puis comparer commande en ligne, suivi, offres, cartes-cadeaux, avis.
 - **LIVE** : requiert Coolify (DATABASE_URL PostgreSQL, CLOVER_*), migrations `db/migrations`, domaine et un test de commande réel. Aucun de ces accès n'est disponible dans cette session ; rien n'est déployé et le site n'est pas LIVE.
+
+## Mise à jour 2026-12-10 (vérification complète)
+
+- **Défaut corrigé** : le job CI « PostgreSQL schema and tenant isolation » échouait sur le commit `63bd42c` (3 tests `*.pg.test.ts` utilisaient encore un plat PPP, `pita-wrap-mixte-shish-taouk-shawarma`). Fixtures déplacées sur le Combo #1 de Pizza Algérie.
+- **Vérifié en local sur un vrai PostgreSQL 16** (instance jetable) : migrations `0001`–`0004` appliquées, rôle limité créé, `db/tests/*.sql` (isolation par locataire, paiements atomiques, baux de cuisine) OK, 14 tests vitest PostgreSQL OK. Les migrations sont donc prêtes à être exécutées sur le PostgreSQL de Coolify.
+- Typecheck OK, lint 0 erreur (20 avertissements hérités), 262 tests OK.
+- **Drive** : nouvelle recherche (fichiers modifiés depuis le 2026-12-05, et « menu v3 / maître ») : aucun nouveau document. Rien n'a changé côté Matt.
+- PR #2 : ouvert, brouillon, aucun commentaire ni revue. Ne pas fusionner sans l'accord de Matt.
+
+### Reste bloqué (Matt doit fournir ou décider)
+1. Menu maître v3 (prix) · 2. Logo officiel · 3. Profils Google/Facebook/Instagram/TikTok confirmés · 4. Achat du domaine pizzaalgerie.ca · 5. Variables Coolify (`DATABASE_URL`, `CLOVER_*`, secrets admin) · 6. Commande en ligne Saint-Léonard (cuisine/Clover) · 7. URL d'un concurrent direct à analyser · 8. Relecture légale des pages privacy / data-deletion.
+
+— Taktak

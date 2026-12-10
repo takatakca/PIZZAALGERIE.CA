@@ -26,16 +26,18 @@ import {
 } from "../oauth.server";
 import { handleBmoPush } from "../push.server";
 
-const PITA = "pita-wrap-mixte-shish-taouk-shawarma";
+const PITA = "combo-1-pizza-bambino-2-pilons-frit-salade-et-sauce-";
 function pitaCombo() {
   const groups = menuItems.find((i) => i.id === PITA)!.modifierGroups!;
   const group = (label: RegExp) => groups.find((g) => label.test(g.labelFr))!;
   const pick = (label: RegExp, choice: RegExp) =>
     group(label).choices.find((c) => choice.test(c.labelFr))!.id;
   let s = defaultSelections(groups);
-  s = toggleChoice(s, group(/^Choix pita/), pick(/^Choix pita/, /^pita$/i));
-  s = toggleChoice(s, group(/^Sauce incluse/), pick(/^Sauce incluse/, /ail/i));
-  s = toggleChoice(s, group(/^Trio/), pick(/^Trio/, /^petite frite \+ pepsi$/i));
+  s = toggleChoice(s, group(/^Choix de pizza/), pick(/^Choix de pizza/, /^napolitaine$/i));
+  s = toggleChoice(s, group(/^Sauce incluse/), pick(/^Sauce incluse/, /b\.b\.q/i));
+  for (const g of groups) {
+    if (g.required && !s[g.id]) s = toggleChoice(s, g, g.choices[0]!.id);
+  }
   return s;
 }
 

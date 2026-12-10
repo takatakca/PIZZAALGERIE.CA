@@ -53,3 +53,9 @@ Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher
 1. Menu maître v3 (prix) · 2. Logo officiel · 3. Profils Google/Facebook/Instagram/TikTok confirmés · 4. Achat du domaine pizzaalgerie.ca · 5. Variables Coolify (`DATABASE_URL`, `CLOVER_*`, secrets admin) · 6. Commande en ligne Saint-Léonard (cuisine/Clover) · 7. URL d'un concurrent direct à analyser · 8. Relecture légale des pages privacy / data-deletion.
 
 — Taktak
+
+## Mise à jour 2026-12-10 (soir) — concurrent et état LIVE
+- **Concurrent analysé en direct** : Pizza Madona, `pizzamadonachaumont.com` (voir `docs/COMPETITOR_ANALYSIS.md`). Constat : commande par téléphone/DoorDash/Uber Eats seulement, menu en images, 233 avis Google ; notre site le dépasse sur les fonctions, il garde l'avantage des avis.
+- **État LIVE vérifié** : `pizzaalgerie.ca` ne résout pas (aucun DNS) → site non déployé. Aucun accès Coolify ni secret dans cette session ; rien n'a été inventé.
+- **PR #2** : ouvert, brouillon, 0 commentaire, CI verte.
+- Blocages inchangés : menu v3, logo, profils Google/réseaux, domaine, variables Coolify/Clover, Saint-Léonard commandable, relecture légale.

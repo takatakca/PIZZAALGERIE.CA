@@ -66,3 +66,27 @@ Matt répond aux points 1 à 4 ; ensuite : poser les variables Coolify, brancher
 - **Constat non corrigé (hérité de PPP, copie conforme)** : titres/meta SEO en anglais sur un site fr-CA ; prix affichés « $11.99 » (format anglais) ; la catégorie Clover « Promo Pizza » ; section « Plus commandés » vide (0 produit). À décider par Matt si on les francise.
 - Drive : aucun menu v3 (recherche refaite). CI vérifiée verte sur le commit précédent ; voir le PR pour le nouveau commit.
 - Blocages inchangés : menu v3, logo, profils, domaine, Coolify/Clover, Saint-Léonard commandable, promotions, relecture légale, **code postal 5839 Jean-Talon E**.
+
+
+## Audit de finalisation — 2026-12-10 (ChatGPT, GitHub)
+
+- Dépôt confirmé : `takatakca/PIZZAALGERIE.CA`, branche par défaut `main`. La racine de `main` contient uniquement `README.md` et `COMPANY-INFORMATION.md` ; l'application se trouve sur `claude/clone-ppp-pizzaalgerie`, PR #2, toujours en brouillon et non fusionnée.
+- HEAD contrôlé : `0baf67862403028f7190205265f3852b7a500dbf`. Le workflow CI #`48592413380` sur ce HEAD est terminé avec succès : job « Typecheck, lint, tests and server build » et job « PostgreSQL schema and tenant isolation » tous deux `success`, y compris build, typecheck, lint, tests, migrations SQL, isolation, paiements et baux de traitement.
+- PR #2 : ouverte, brouillon, aucun avis de revue ni fil de revue. PR #1 (corrections des données canoniques) : toujours ouverte en brouillon, en attente de la décision de Matt sur le conflit de source. Aucune fusion effectuée.
+- LIVE : l'ouverture HTTP directe de `https://pizzaalgerie.ca` et `https://www.pizzaalgerie.ca` n'a pas fourni de page accessible. Cela ne prouve pas à lui seul l'état DNS actuel ; les notes du 10 décembre rapportent déjà une absence de DNS. Aucun déploiement, serveur Coolify, base PostgreSQL de production ou paiement Clover LIVE n'a pu être vérifié avec les accès disponibles. **Statut non-LIVE / non prouvé ; pas 100 %.**
+- Concurrent revérifié en direct : Pizza Madona, site officiel accessible. La page affiche commande par téléphone, DoorDash et Uber Eats, un menu sous forme de deux images, 233 avis Google et les heures 11 h–20 h 30 du dimanche au mercredi / 11 h–21 h du jeudi au samedi. Le code du PR #2 offre une commande directe Clover, un menu structuré, du suivi, des cartes-cadeaux et des pages d'aide ; offres/récompenses sont vides et l'avantage fonctionnel reste théorique tant que le site n'est pas LIVE. L'avantage du concurrent en avis reste à égaler avec le profil officiel confirmé.
+- Correctif sûr dans `.env.example` : BMO réglé sur `production` (pas sandbox) et bénéficiaire par défaut « Pizza Algérie » (plus « PPP Pizzeria »). Les secrets, le compte bénéficiaire et les URL de production restent vides ; `bmoConfigured()` demeure donc faux jusqu'à fourniture et configuration des valeurs bancaires officielles. Aucun paiement ni appel externe déclenché.
+- Google Drive : aucun connecteur Drive n'est disponible dans cette session ; aucune nouvelle recherche Drive n'a été prétendue. Les fichiers GitHub du projet ont été lus.
+
+### Blocages Matt-only inchangés
+
+1. Menu maître v3 et vérification/validation des prix Clover contre les règles de prix officielles.
+2. Logo officiel Pizza Algérie.
+3. Profils Google, Facebook, Instagram et TikTok confirmés.
+4. Achat/activation du domaine `pizzaalgerie.ca` (décision et paiement de Matt).
+5. Variables de production Coolify/PostgreSQL, identifiants Clover et secrets admin, fournis par Matt ; migrations et vérification LIVE ensuite.
+6. Confirmation cuisine/Clover et autorisation de commande en ligne pour Saint-Léonard.
+7. Relecture et approbation des pages légales.
+8. Code postal officiel de 5839 rue Jean-Talon E, s'il doit être affiché ; ne pas inventer.
+
+Ne pas fusionner les PR, acheter le domaine, saisir de secrets, activer de paiement ou annoncer une mise en ligne avant résolution des éléments concernés et preuve LIVE. Prochaine étape : attendre uniquement les décisions/données de Matt ; continuer tout le travail non dépendant sans contourner les blocages.

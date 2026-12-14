@@ -123,20 +123,30 @@ export interface Brand {
  */
 export const GROUP_PHONE = { display: "(450) 999-4999", e164: "+14509994999" } as const;
 
-/**
- * Clover Online Ordering page of the On2GO.ca merchant: the first "Commander" button of every brand that cooks at
- * NDG (pickup at Somerled). Saint-Léonard has no Clover ordering, so it is never shown for that kitchen alone.
- * Google agent, 2026-10-09 (private/google/ORDER_LINKS.md). The build variable VITE_CLOVER_ONLINE_ORDERING_URL
- * can replace it.
- */
-export const CLOVER_ONLINE_ORDERING_URL: string | null =
-  (import.meta.env?.["VITE_CLOVER_ONLINE_ORDERING_URL"] as string | undefined)?.trim() ||
-  "https://www.clover.com/online-ordering/6280";
+/** Only the owner-confirmed Pizza Algérie Clover storefront may be linked. */
+export function confirmedCloverOrderingUrl(raw: string | undefined): string | null {
+  if (!raw?.trim()) return null;
+  try {
+    const url = new URL(raw.trim());
+    if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
+    if (url.hostname !== "www.clover.com" && url.hostname !== "clover.com") return null;
+    if (!url.pathname.startsWith("/online-ordering/") || url.pathname === "/online-ordering/") {
+      return null;
+    }
+    return url.href;
+  } catch {
+    return null;
+  }
+}
+
+export const CLOVER_ONLINE_ORDERING_URL = confirmedCloverOrderingUrl(
+  import.meta.env?.["VITE_CLOVER_ONLINE_ORDERING_URL"] as string | undefined,
+);
 
 /**
  * Kitchen facts: canonical copy in the Groupe TAKATAK data sheet ("données canoniques", Drive, 2026-12-02).
  * NDG 6280 av. Somerled and Saint-Léonard 5839 rue Jean-Talon E; hours 11:00–23:00 every day for Pizza Algérie
- * (the 16:00–03:00 exception belongs to Pizza Algérie NDG only). The old Sainte-Catherine E address is closed: never used.
+ * (the 16:00–03:00 exception belongs to PPP NDG only). The old Sainte-Catherine E address is closed: never used.
  */
 export const KITCHENS: Record<KitchenId, Kitchen> = {
   ndg: {

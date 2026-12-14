@@ -1,5 +1,7 @@
 # Journal de travail
 
+- 2026-12-14 | ChatGPT — relève QMAPS (concurrente à 08:39 HNE), bascule Pizza Algérie | claude/clone-ppp-pizzaalgerie → PR #2 | active | Vérification de la CI exacte, disponibilité publique, garde de destination Clover non confirmée | Ne pas fusionner ni déployer.
+
 - 2026-12-10 | ChatGPT — audit finalisation | claude/clone-ppp-pizzaalgerie → PR #2 | blocked: prérequis de production à fournir/décider par Matt | Relecture AGENTS.md, WORKLOG.md, NOTES-REPRISE-2026-12-05.md, COMPANY-INFORMATION.md et docs/AGENT_HANDOFF.md ; HEAD 0baf67862403028f7190205265f3852b7a500dbf ; CI 48592413380 (qualité + PostgreSQL) success ; PR #2 brouillon ouvert, aucune revue ; domaine inaccessible lors de la vérification HTTP, aucun déploiement LIVE prouvé ; concurrent Pizza Madona revérifié sur son site officiel ; modèle BMO corrigé pour production et marque Pizza Algérie, identifiants/endpoints laissés vides | Prochaine étape : Matt fournit/valide menu maître v3, logo, profils, domaine, identifiants Coolify/Clover, configuration commande Saint-Léonard et relecture légale ; ne pas fusionner/déployer avant clôture des blocages
 
 Plus récent en haut, une ligne par travail. Règle : `AGENTS.md` › Règle du journal de travail.

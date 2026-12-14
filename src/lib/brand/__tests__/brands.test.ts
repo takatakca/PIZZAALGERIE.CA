@@ -5,6 +5,7 @@ import {
   GROUP_PHONE,
   KITCHENS,
   brandDishIds,
+  confirmedCloverOrderingUrl,
   getBrand,
   isPreviewHost,
   resolveBrandId,
@@ -16,6 +17,23 @@ import { brandJsonLd } from "@/lib/brand/schema";
 const brand = getBrand(DEFAULT_BRAND_ID);
 
 describe("Pizza Algérie brand (single-brand clone of the pppmtl.com app)", () => {
+  it("fails closed on absent or invalid Clover storefront links", () => {
+    for (const raw of [
+      undefined,
+      "",
+      "http://www.clover.com/online-ordering/example",
+      "https://www.clover.com.example.invalid/online-ordering/example",
+      "https://user@www.clover.com/online-ordering/example",
+      "https://www.clover.com/online-ordering/",
+      "https://www.clover.com/",
+    ]) {
+      expect(confirmedCloverOrderingUrl(raw)).toBeNull();
+    }
+    expect(confirmedCloverOrderingUrl(" https://www.clover.com/online-ordering/example ")).toBe(
+      "https://www.clover.com/online-ordering/example",
+    );
+  });
+
   it("has exactly one brand: Pizza Algérie", () => {
     expect(BRANDS).toHaveLength(1);
     expect(brand.name).toBe("Pizza Algérie");

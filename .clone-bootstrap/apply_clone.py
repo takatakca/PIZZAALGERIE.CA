@@ -45,7 +45,7 @@ copied = 0
 for root, dirs, files in os.walk(SRC):
     rel = os.path.relpath(root, SRC)
     parts = [] if rel == "." else rel.split(os.sep)
-    dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS]
+    dirs[:] = [d for d in dirs if d != ".git" and (parts or d not in EXCLUDE_DIRS)]
     if parts and parts[0] in EXCLUDE_DIRS:
         continue
     for f in files:

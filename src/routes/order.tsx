@@ -330,7 +330,7 @@ function OrderPage() {
                         )}
                         {item.badges.includes("deal") && (
                           <span className="bg-primary px-1.5 py-0.5 text-[0.55rem] font-bold uppercase tracking-widest text-primary-foreground">
-                            {t("20% off", "20 % de rabais")}
+                            {t("On sale", "En rabais", "En oferta")}
                           </span>
                         )}
                       </span>

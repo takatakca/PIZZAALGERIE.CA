@@ -45,7 +45,7 @@ export const Route = createFileRoute("/track")({
   component: TrackPage,
 });
 
-type Provider = "ppp_direct" | "phone" | "uber_eats" | "doordash" | "skip" | null;
+type Provider = "ppp_direct" | "phone" | "uber_eats" | null;
 
 const statusLadder = [
   { key: "received", en: "Received", fr: "Reçue", icon: PackageCheck },
@@ -55,24 +55,13 @@ const statusLadder = [
   { key: "delivered", en: "Delivered", fr: "Livrée", icon: CheckCircle2 },
 ] as const;
 
-const marketplaceMeta: Record<
-  "uber_eats" | "doordash" | "skip",
-  { labelEn: string; labelFr: string; appUrl: string }
-> = {
+const marketplaceMeta: Record<"uber_eats", { labelEn: string; labelFr: string; appUrl: string }> = {
   uber_eats: {
     labelEn: "Uber Eats",
     labelFr: "Uber Eats",
-    appUrl: orderingChannels.find((c) => c.id === "uber_eats")!.trackingUrl,
-  },
-  doordash: {
-    labelEn: "DoorDash",
-    labelFr: "DoorDash",
-    appUrl: orderingChannels.find((c) => c.id === "doordash")!.trackingUrl,
-  },
-  skip: {
-    labelEn: "Skip the Dishes",
-    labelFr: "Skip the Dishes",
-    appUrl: orderingChannels.find((c) => c.id === "skip")!.trackingUrl,
+    appUrl:
+      orderingChannels.find((c) => c.id === "uber_eats")?.trackingUrl ??
+      "https://www.ubereats.com/orders",
   },
 };
 
@@ -92,7 +81,7 @@ function TrackPage() {
     setLookupError(null);
     setLookupTried(false);
     trackProviderSelected(p);
-    if (p === "uber_eats" || p === "doordash" || p === "skip") {
+    if (p === "uber_eats") {
       trackExternalOrder(p, location.id, "/track");
     }
   }
@@ -310,7 +299,7 @@ function TrackPage() {
             </div>
           )}
 
-          {(provider === "uber_eats" || provider === "doordash" || provider === "skip") && (
+          {provider === "uber_eats" && (
             <div className="mt-8 border border-border p-5">
               <h2 className="font-display text-2xl uppercase leading-none">
                 {t("Tracked on ", "Suivie sur ")}

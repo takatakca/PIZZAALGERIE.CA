@@ -83,7 +83,8 @@ export function brandJsonLd(brand: Brand) {
         streetAddress: k.street,
         addressLocality: k.city,
         addressRegion: k.region,
-        postalCode: k.postalCode,
+        // Omitted (not "") while the owner has not confirmed the postal code.
+        ...(k.postalCode.trim() ? { postalCode: k.postalCode } : {}),
         addressCountry: "CA",
       },
       // Only approved hours (null = not confirmed by the owner: no hours rather than wrong ones).

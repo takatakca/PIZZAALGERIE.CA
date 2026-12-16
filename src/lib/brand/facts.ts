@@ -36,8 +36,13 @@ export function brandItems(brand: Brand): MenuItem[] {
     .filter((i): i is MenuItem => i !== null);
 }
 
+/**
+ * "6280 Av Somerled, Montréal, QC H3X 2B6". A kitchen whose postal code the owner has not confirmed (5839 Jean-Talon E)
+ * is written without one, never with an empty value or a stray space.
+ */
 export function kitchenAddress(k: Kitchen): string {
-  return `${k.street}, ${k.city}, ${k.region} ${k.postalCode}`;
+  const region = [k.region, k.postalCode].filter((part) => part.trim() !== "").join(" ");
+  return [k.street, k.city, region].join(", ");
 }
 
 export function googleMapsUrl(cid: string): string {

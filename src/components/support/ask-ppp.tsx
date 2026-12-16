@@ -65,8 +65,8 @@ export function AskPPP({ onEscalate }: { onEscalate?: () => void }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={t(
-            "Try: Where is my DoorDash order?",
-            "Essayez : Où est ma commande DoorDash?",
+            "Try: Where is my Uber Eats order?",
+            "Essayez : Où est ma commande Uber Eats?",
           )}
           className="w-full bg-transparent text-sm outline-none"
           aria-label={t("Ask Pizza Algérie a question", "Posez une question à Pizza Algérie")}

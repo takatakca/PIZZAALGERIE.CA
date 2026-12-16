@@ -7,8 +7,19 @@ import { SearchOverlay } from "@/components/search/search-overlay";
 import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
-import { canOrder, comingSoonLocations, openLocations, pastLocations } from "@/config/locations";
+import {
+  canOrder,
+  comingSoonLocations,
+  openLocations,
+  pastLocations,
+  restaurantLocations,
+} from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
+
+/** The real kitchens, from config: "Notre-Dame-de-Grâce and Saint-Léonard". */
+const kitchenAreas = new Intl.ListFormat("en", { style: "long", type: "conjunction" }).format(
+  restaurantLocations.map((l) => l.neighborhood),
+);
 
 export const Route = createFileRoute("/locations/")({
   head: () => ({
@@ -16,14 +27,12 @@ export const Route = createFileRoute("/locations/")({
       { title: "Pizza Algérie Locations | Montréal & Area" },
       {
         name: "description",
-        content:
-          "Every Pizza Algérie location: open restaurants in Notre-Dame-de-Grâce and Sainte-Catherine E, stores coming soon, and our original Montréal-Nord kitchen.",
+        content: `Pizza Algérie restaurants in Montréal: ${kitchenAreas}. Find the address, hours and phone number of each location.`,
       },
       { property: "og:title", content: "Pizza Algérie Locations" },
       {
         property: "og:description",
-        content:
-          "Find an open Pizza Algérie, see what's coming soon, and read our location history.",
+        content: `Find a Pizza Algérie restaurant in ${kitchenAreas}.`,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/locations") },

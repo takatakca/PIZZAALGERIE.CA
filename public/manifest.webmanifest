@@ -1,0 +1,38 @@
+{
+  "name": "Pizza Algérie",
+  "short_name": "Pizza Algérie",
+  "description": "Combos pizza, pizza Philly steak et pain magique de Pizza Algérie, à NDG et Saint-Léonard, Montréal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "lang": "fr-CA",
+  "categories": [
+    "food",
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "/icons/pizza-algerie-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Commander",
+      "url": "/order"
+    },
+    {
+      "name": "Menu complet",
+      "url": "/menu"
+    },
+    {
+      "name": "Offres",
+      "url": "/offers"
+    }
+  ]
+}
